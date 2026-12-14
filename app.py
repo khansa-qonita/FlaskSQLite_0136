@@ -50,6 +50,7 @@ def edit(id):
         "SELECT * FROM books WHERE id = ?", (id,)
     ).fetchone()
 
+
     if not book:
         return "Buku tidak ditemukan", 404
 
